@@ -1,0 +1,1766 @@
+[
+  {
+    "title": "Если все кошки в мире исчезнут (покет)",
+    "author": "Гэнки Кавамура",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 399,
+      "old": 499
+    },
+    "rating": {
+      "value": 4.41,
+      "reviews": 6700
+    },
+    "inStock": true
+  },
+  {
+    "title": "1984 (новый перевод)",
+    "author": "Джордж Оруэлл",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 359,
+      "old": 449
+    },
+    "rating": {
+      "value": 4.62,
+      "reviews": 2400
+    },
+    "inStock": true
+  },
+  {
+    "title": "Кафе на краю земли",
+    "author": "Джон Стрелеки",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 399,
+      "old": 499
+    },
+    "rating": {
+      "value": 4.32,
+      "reviews": 1700
+    },
+    "inStock": true
+  },
+  {
+    "title": "Спеши любить",
+    "author": "Николас Спаркс",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 379,
+      "old": 462
+    },
+    "rating": {
+      "value": 4.75,
+      "reviews": 3600
+    },
+    "inStock": true
+  },
+  {
+    "title": "Скорбь Сатаны",
+    "author": "Мария Корелли",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 369,
+      "old": 461
+    },
+    "rating": {
+      "value": 4.53,
+      "reviews": 2100
+    },
+    "inStock": true
+  },
+  {
+    "title": "Ставок больше нет",
+    "author": "Жан-Поль Сартр",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 349,
+      "old": 436
+    },
+    "rating": {
+      "value": 4.59,
+      "reviews": 2000
+    },
+    "inStock": true
+  },
+  {
+    "title": "Бог всегда путешествует инкогнито",
+    "author": "Лоран Гунель",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 499,
+      "old": 624
+    },
+    "rating": {
+      "value": 4.5,
+      "reviews": 1400
+    },
+    "inStock": true
+  },
+  {
+    "title": "Если твоя память исчезнет (покет)",
+    "author": "Гэнки Кавамура",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 399,
+      "old": 499
+    },
+    "rating": {
+      "value": 4.73,
+      "reviews": 1200
+    },
+    "inStock": true
+  },
+  {
+    "title": "Дневник памяти",
+    "author": "Николас Спаркс",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 379,
+      "old": 474
+    },
+    "rating": {
+      "value": 4.68,
+      "reviews": 2200
+    },
+    "inStock": true
+  },
+  {
+    "title": "Грозовой перевал",
+    "author": "Эмили Джейн Бронте",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 319,
+      "old": 399
+    },
+    "rating": {
+      "value": 4.52,
+      "reviews": 2900
+    },
+    "inStock": true
+  },
+  {
+    "title": "Джейсон Стэтхем. Большая книга цитат",
+    "author": "Джейсон Стэтхем",
+    "binding": "Твердая обложка",
+    "price": {
+      "current": 499,
+      "old": 624
+    },
+    "rating": {
+      "value": 4.63,
+      "reviews": 282
+    },
+    "inStock": true
+  },
+  {
+    "title": "Преступление и наказание",
+    "author": "Федор Достоевский",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 349,
+      "old": 436
+    },
+    "rating": {
+      "value": 4.61,
+      "reviews": 1600
+    },
+    "inStock": true
+  },
+  {
+    "title": "Идиот",
+    "author": "Федор Достоевский",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 339,
+      "old": 424
+    },
+    "rating": {
+      "value": 4.63,
+      "reviews": 797
+    },
+    "inStock": true
+  },
+  {
+    "title": "Конституция Российской Федерации со всеми последними поправками. С учетом образования в составе Российской Федерации новых субъектов",
+    "author": "Законы и Кодексы",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 149,
+      "old": 186
+    },
+    "rating": {
+      "value": 4.88,
+      "reviews": 181
+    },
+    "inStock": true
+  },
+  {
+    "title": "Мастер и Маргарита: роман",
+    "author": "Михаил Булгаков",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 319,
+      "old": 399
+    },
+    "rating": {
+      "value": 4.74,
+      "reviews": 1600
+    },
+    "inStock": true
+  },
+  {
+    "title": "Мы",
+    "author": "Евгений Замятин",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 309,
+      "old": 386
+    },
+    "rating": {
+      "value": 4.43,
+      "reviews": 1300
+    },
+    "inStock": true
+  },
+  {
+    "title": "Отцы и дети",
+    "author": "Иван Тургенев",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 319,
+      "old": 399
+    },
+    "rating": {
+      "value": 4.65,
+      "reviews": 1200
+    },
+    "inStock": true
+  },
+  {
+    "title": "Игрок",
+    "author": "Федор Достоевский",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 309,
+      "old": 386
+    },
+    "rating": {
+      "value": 4.65,
+      "reviews": 1000
+    },
+    "inStock": true
+  },
+  {
+    "title": "Портрет Дориана Грея",
+    "author": "Оскар Уайльд",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 329,
+      "old": 411
+    },
+    "rating": {
+      "value": 4.46,
+      "reviews": 2700
+    },
+    "inStock": true
+  },
+  {
+    "title": "География. 5 класс. Контурные карты",
+    "author": "Алексей Матвеев",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 249,
+      "old": 311
+    },
+    "rating": {
+      "value": 4.19,
+      "reviews": 55
+    },
+    "inStock": true
+  },
+  {
+    "title": "Десять негритят",
+    "author": "Агата Кристи",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 499,
+      "old": 624
+    },
+    "rating": {
+      "value": 4.73,
+      "reviews": 2800
+    },
+    "inStock": true
+  },
+  {
+    "title": "Искусство любить",
+    "author": "Эрих Фромм",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 389,
+      "old": 486
+    },
+    "rating": {
+      "value": 4.08,
+      "reviews": 759
+    },
+    "inStock": true
+  },
+  {
+    "title": "Посторонний",
+    "author": "Альбер Камю",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 349,
+      "old": 436
+    },
+    "rating": {
+      "value": 4.51,
+      "reviews": 1300
+    },
+    "inStock": true
+  },
+  {
+    "title": "Горе от ума",
+    "author": "Александр Грибоедов",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 309,
+      "old": 386
+    },
+    "rating": {
+      "value": 4.62,
+      "reviews": 1100
+    },
+    "inStock": true
+  },
+  {
+    "title": "Белые ночи",
+    "author": "Федор Достоевский",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 309,
+      "old": 386
+    },
+    "rating": {
+      "value": 4.58,
+      "reviews": 1400
+    },
+    "inStock": true
+  },
+  {
+    "title": "География. 6 класс. Контурные карты",
+    "author": "Алексей Матвеев",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 249,
+      "old": 311
+    },
+    "rating": {
+      "value": 4.59,
+      "reviews": 56
+    },
+    "inStock": true
+  },
+  {
+    "title": "География. 8 класс. Атлас. (РГО)",
+    "author": "Наталья Ольховая, Алексей Приваловский",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 449,
+      "old": 561
+    },
+    "rating": {
+      "value": 4.72,
+      "reviews": 118
+    },
+    "inStock": true
+  },
+  {
+    "title": "Трудно быть богом: фантастическая повесть",
+    "author": "Борис Стругацкий, Аркадий Стругацкий",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 399,
+      "old": 499
+    },
+    "rating": {
+      "value": 4.49,
+      "reviews": 342
+    },
+    "inStock": true
+  },
+  {
+    "title": "Обломов",
+    "author": "Иван Гончаров",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 349,
+      "old": 436
+    },
+    "rating": {
+      "value": 4.5,
+      "reviews": 809
+    },
+    "inStock": true
+  },
+  {
+    "title": "Гордость и предубеждение",
+    "author": "Джейн Остен",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 339,
+      "old": 424
+    },
+    "rating": {
+      "value": 4.83,
+      "reviews": 1400
+    },
+    "inStock": true
+  },
+  {
+    "title": "Наедине с собой",
+    "author": "Марк Аврелий Антонин",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 309,
+      "old": 386
+    },
+    "rating": {
+      "value": 4.63,
+      "reviews": 399
+    },
+    "inStock": true
+  },
+  {
+    "title": "На Западном фронте без перемен",
+    "author": "Эрих Мария Ремарк",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 399,
+      "old": 499
+    },
+    "rating": {
+      "value": 4.71,
+      "reviews": 1100
+    },
+    "inStock": true
+  },
+  {
+    "title": "Мартин Иден",
+    "author": "Джек Лондон",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 349,
+      "old": 436
+    },
+    "rating": {
+      "value": 4.55,
+      "reviews": 1300
+    },
+    "inStock": true
+  },
+  {
+    "title": "Письма Баламута. Баламут предлагает тост",
+    "author": "Клайв Льюис",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 379,
+      "old": 474
+    },
+    "rating": {
+      "value": 4.51,
+      "reviews": 661
+    },
+    "inStock": true
+  },
+  {
+    "title": "Маленькие женщины (новый перевод)",
+    "author": "Луиза Мэй Олкотт",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 329,
+      "old": 411
+    },
+    "rating": {
+      "value": 4.78,
+      "reviews": 1600
+    },
+    "inStock": true
+  },
+  {
+    "title": "Бойцовский клуб",
+    "author": "Чак Паланик",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 429,
+      "old": 536
+    },
+    "rating": {
+      "value": 4.6,
+      "reviews": 1300
+    },
+    "inStock": true
+  },
+  {
+    "title": "Убийство в \"Восточном экспрессе\"",
+    "author": "Агата Кристи",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 479,
+      "old": 599
+    },
+    "rating": {
+      "value": 4.75,
+      "reviews": 2000
+    },
+    "inStock": true
+  },
+  {
+    "title": "Уголовно-процессуальный кодекс Российской Федерации на 2027 год. Со всеми изменениями, законопроектами и постановлениями судов",
+    "author": "Законы и Кодексы",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 229,
+      "old": 279
+    },
+    "rating": {
+      "value": 4.88,
+      "reviews": 28
+    },
+    "inStock": true
+  },
+  {
+    "title": "География. 9 класс. Контурные карты. (РГО)",
+    "author": "Наталья Ольховая, Алексей Приваловский",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 239,
+      "old": 299
+    },
+    "rating": {
+      "value": 4.64,
+      "reviews": 91
+    },
+    "inStock": true
+  },
+  {
+    "title": "География. 9 класс. Атлас. (РГО)",
+    "author": "Наталья Ольховая, Алексей Приваловский",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 449,
+      "old": 561
+    },
+    "rating": {
+      "value": 4.59,
+      "reviews": 121
+    },
+    "inStock": true
+  },
+  {
+    "title": "Одиссея",
+    "author": "Гомер",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 329,
+      "old": 411
+    },
+    "rating": {
+      "value": 4.69,
+      "reviews": 328
+    },
+    "inStock": true
+  },
+  {
+    "title": "Морфий",
+    "author": "Михаил Булгаков",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 299,
+      "old": 374
+    },
+    "rating": {
+      "value": 4.66,
+      "reviews": 939
+    },
+    "inStock": true
+  },
+  {
+    "title": "География. 7 класс. Контурные карты. (РГО)",
+    "author": "Наталья Ольховая, Алексей Приваловский",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 239,
+      "old": 299
+    },
+    "rating": {
+      "value": 4.66,
+      "reviews": 74
+    },
+    "inStock": true
+  },
+  {
+    "title": "Уголовный кодекс Российской Федерации на 2027 год. Со всеми изменениями, законопроектами и постановлениями судов",
+    "author": "Уголовно-процессуальное право",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 229,
+      "old": 286
+    },
+    "rating": {
+      "value": 4.95,
+      "reviews": 18
+    },
+    "inStock": true
+  },
+  {
+    "title": "Кэрри",
+    "author": "Стивен Кинг",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 379,
+      "old": 474
+    },
+    "rating": {
+      "value": 4.66,
+      "reviews": 1500
+    },
+    "inStock": true
+  },
+  {
+    "title": "Маленький принц",
+    "author": "Антуан де Сент-Экзюпери",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 329,
+      "old": 411
+    },
+    "rating": {
+      "value": 4.68,
+      "reviews": 1800
+    },
+    "inStock": true
+  },
+  {
+    "title": "Братья Карамазовы",
+    "author": "Федор Достоевский",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 429,
+      "old": 536
+    },
+    "rating": {
+      "value": 4.65,
+      "reviews": 460
+    },
+    "inStock": true
+  },
+  {
+    "title": "Скотный Двор. Эссе",
+    "author": "Джордж Оруэлл",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 349,
+      "old": 436
+    },
+    "rating": {
+      "value": 4.69,
+      "reviews": 691
+    },
+    "inStock": true
+  },
+  {
+    "title": "Повелитель мух",
+    "author": "Уильям Голдинг",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 429,
+      "old": 536
+    },
+    "rating": {
+      "value": 4.3,
+      "reviews": 1300
+    },
+    "inStock": true
+  },
+  {
+    "title": "О дивный новый мир",
+    "author": "Олдос Леонард Хаксли",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 449,
+      "old": 561
+    },
+    "rating": {
+      "value": 4.62,
+      "reviews": 813
+    },
+    "inStock": true
+  },
+  {
+    "title": "Великий Гэтсби",
+    "author": "Френсис Скотт Фицджеральд",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 319,
+      "old": 399
+    },
+    "rating": {
+      "value": 4.62,
+      "reviews": 1100
+    },
+    "inStock": true
+  },
+  {
+    "title": "Гроза. Бесприданница",
+    "author": "Александр Островский",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 309,
+      "old": 386
+    },
+    "rating": {
+      "value": 4.57,
+      "reviews": 577
+    },
+    "inStock": true
+  },
+  {
+    "title": "Джейн Эйр",
+    "author": "Шарлотта Бронте",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 359,
+      "old": 449
+    },
+    "rating": {
+      "value": 4.62,
+      "reviews": 1700
+    },
+    "inStock": true
+  },
+  {
+    "title": "Государь. О военном искусстве",
+    "author": "Никколо Макиавелли",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 349,
+      "old": 436
+    },
+    "rating": {
+      "value": 4.52,
+      "reviews": 269
+    },
+    "inStock": true
+  },
+  {
+    "title": "Пикник на обочине",
+    "author": "Борис Стругацкий, Аркадий Стругацкий",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 399,
+      "old": 499
+    },
+    "rating": {
+      "value": 4.55,
+      "reviews": 593
+    },
+    "inStock": true
+  },
+  {
+    "title": "Бесы. Роман",
+    "author": "Федор Достоевский",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 359,
+      "old": 449
+    },
+    "rating": {
+      "value": 4.65,
+      "reviews": 461
+    },
+    "inStock": true
+  },
+  {
+    "title": "Маленький принц",
+    "author": "Антуан де Сент-Экзюпери",
+    "binding": "Твердая обложка",
+    "price": {
+      "current": 389,
+      "old": 486
+    },
+    "rating": {
+      "value": 4.71,
+      "reviews": 407
+    },
+    "inStock": true
+  },
+  {
+    "title": "Театр",
+    "author": "Уильям Сомерсет Моэм",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 429,
+      "old": 536
+    },
+    "rating": {
+      "value": 4.53,
+      "reviews": 893
+    },
+    "inStock": true
+  },
+  {
+    "title": "Убийства по алфавиту",
+    "author": "Агата Кристи",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 499,
+      "old": 624
+    },
+    "rating": {
+      "value": 4.69,
+      "reviews": 1500
+    },
+    "inStock": true
+  },
+  {
+    "title": "Мертвые души: поэма",
+    "author": "Николай Гоголь",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 309,
+      "old": 386
+    },
+    "rating": {
+      "value": 4.49,
+      "reviews": 1100
+    },
+    "inStock": true
+  },
+  {
+    "title": "Демиан",
+    "author": "Герман Гессе",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 389,
+      "old": 486
+    },
+    "rating": {
+      "value": 4.48,
+      "reviews": 794
+    },
+    "inStock": true
+  },
+  {
+    "title": "Герой нашего времени: роман",
+    "author": "Михаил Лермонтов",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 299,
+      "old": 374
+    },
+    "rating": {
+      "value": 4.66,
+      "reviews": 1400
+    },
+    "inStock": true
+  },
+  {
+    "title": "Человек недостойный",
+    "author": "Дадзай Осаму",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 329,
+      "old": 411
+    },
+    "rating": {
+      "value": 4.46,
+      "reviews": 1800
+    },
+    "inStock": true
+  },
+  {
+    "title": "Капитанская дочка",
+    "author": "Александр Пушкин",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 309,
+      "old": 386
+    },
+    "rating": {
+      "value": 4.69,
+      "reviews": 970
+    },
+    "inStock": true
+  },
+  {
+    "title": "Фауст",
+    "author": "Иоганн Вольфганг Гёте",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 359,
+      "old": 449
+    },
+    "rating": {
+      "value": 4.45,
+      "reviews": 485
+    },
+    "inStock": true
+  },
+  {
+    "title": "География. 7 класс. Контурные карты",
+    "author": "Алексей Матвеев",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 249,
+      "old": 311
+    },
+    "rating": {
+      "value": 4.68,
+      "reviews": 46
+    },
+    "inStock": true
+  },
+  {
+    "title": "Ночь в Лиссабоне",
+    "author": "Эрих Мария Ремарк",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 429,
+      "old": 536
+    },
+    "rating": {
+      "value": 4.6,
+      "reviews": 855
+    },
+    "inStock": true
+  },
+  {
+    "title": "Превращение",
+    "author": "Франц Кафка",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 359,
+      "old": 449
+    },
+    "rating": {
+      "value": 4.45,
+      "reviews": 518
+    },
+    "inStock": true
+  },
+  {
+    "title": "Анна Каренина: роман",
+    "author": "Лев Толстой",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 379,
+      "old": 474
+    },
+    "rating": {
+      "value": 4.55,
+      "reviews": 592
+    },
+    "inStock": true
+  },
+  {
+    "title": "Яма: роман",
+    "author": "Александр Куприн",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 319,
+      "old": 399
+    },
+    "rating": {
+      "value": 4.67,
+      "reviews": 686
+    },
+    "inStock": true
+  },
+  {
+    "title": "Вечеринка в Хэллоуин",
+    "author": "Агата Кристи",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 499,
+      "old": 624
+    },
+    "rating": {
+      "value": 4.51,
+      "reviews": 1100
+    },
+    "inStock": true
+  },
+  {
+    "title": "О мышах и людях. Жемчужина",
+    "author": "Джон Стейнбек",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 399,
+      "old": 499
+    },
+    "rating": {
+      "value": 4.58,
+      "reviews": 819
+    },
+    "inStock": true
+  },
+  {
+    "title": "Вишневый сад",
+    "author": "Антон Чехов",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 319,
+      "old": 399
+    },
+    "rating": {
+      "value": 4.6,
+      "reviews": 855
+    },
+    "inStock": true
+  },
+  {
+    "title": "Таро Уэйта. Классическая колода Артура Эдварда Уэйта (78 карт+2 пустые карты)",
+    "author": "Артур Эдвард Уэйт",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 499,
+      "old": 624
+    },
+    "rating": {
+      "value": 4.88,
+      "reviews": 209
+    },
+    "inStock": true
+  },
+  {
+    "title": "Периодическая система элементов Д.И.Менделеева. Ряд активности металлов, электрический ряд напряжений, растворимость кислот, солей и оснований в воде",
+    "author": "Дмитрий Менделеев",
+    "binding": "",
+    "price": {
+      "current": 36,
+      "old": null
+    },
+    "rating": {
+      "value": 4.75,
+      "reviews": 185
+    },
+    "inStock": true
+  },
+  {
+    "title": "Бесцветный Цкуру Тадзаки и годы его странствий",
+    "author": "Харуки Мураками",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 499,
+      "old": 624
+    },
+    "rating": {
+      "value": 4.81,
+      "reviews": 793
+    },
+    "inStock": true
+  },
+  {
+    "title": "Незнакомка из Уайлдфелл-Холла",
+    "author": "Энн Бронте",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 359,
+      "old": 449
+    },
+    "rating": {
+      "value": 4.8,
+      "reviews": 958
+    },
+    "inStock": true
+  },
+  {
+    "title": "Процесс",
+    "author": "Франц Кафка",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 319,
+      "old": 399
+    },
+    "rating": {
+      "value": 4.48,
+      "reviews": 500
+    },
+    "inStock": true
+  },
+  {
+    "title": "Убийца не Анна. Детективная книга-головоломка",
+    "author": "Игры. Развлечения. Сценарии праздников",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 449,
+      "old": 539
+    },
+    "rating": {
+      "value": 4.22,
+      "reviews": 4
+    },
+    "inStock": true
+  },
+  {
+    "title": "Человек с миллионом. Что мы теряем, когда находим деньги",
+    "author": "Гэнки Кавамура",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 399,
+      "old": 499
+    },
+    "rating": {
+      "value": 4.78,
+      "reviews": 595
+    },
+    "inStock": true
+  },
+  {
+    "title": "Вендетта, или История всеми забытого",
+    "author": "Мария Корелли",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 369,
+      "old": 461
+    },
+    "rating": {
+      "value": 4.6,
+      "reviews": 635
+    },
+    "inStock": true
+  },
+  {
+    "title": "Заводной апельсин",
+    "author": "Энтони Бёрджесс",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 389,
+      "old": 486
+    },
+    "rating": {
+      "value": 4.4,
+      "reviews": 1000
+    },
+    "inStock": true
+  },
+  {
+    "title": "Божественная Комедия",
+    "author": "Данте Алигьери",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 349,
+      "old": 436
+    },
+    "rating": {
+      "value": 4.43,
+      "reviews": 380
+    },
+    "inStock": true
+  },
+  {
+    "title": "Униженные и оскорбленные",
+    "author": "Федор Достоевский",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 319,
+      "old": 399
+    },
+    "rating": {
+      "value": 4.68,
+      "reviews": 458
+    },
+    "inStock": true
+  },
+  {
+    "title": "На вилле",
+    "author": "Уильям Сомерсет Моэм",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 359,
+      "old": 449
+    },
+    "rating": {
+      "value": 4.59,
+      "reviews": 843
+    },
+    "inStock": true
+  },
+  {
+    "title": "География. 5 класс. Контурные карты (РГО)",
+    "author": "Наталья Ольховая, Алексей Приваловский",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 239,
+      "old": 299
+    },
+    "rating": {
+      "value": 4.68,
+      "reviews": 38
+    },
+    "inStock": true
+  },
+  {
+    "title": "Евгений Онегин  [Борис Годунов  Маленькие трагедии]",
+    "author": "Александр Пушкин",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 309,
+      "old": 386
+    },
+    "rating": {
+      "value": 4.75,
+      "reviews": 905
+    },
+    "inStock": true
+  },
+  {
+    "title": "Тошнота",
+    "author": "Жан-Поль Сартр",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 429,
+      "old": 536
+    },
+    "rating": {
+      "value": 4.34,
+      "reviews": 407
+    },
+    "inStock": true
+  },
+  {
+    "title": "Послемрак",
+    "author": "Харуки Мураками",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 499,
+      "old": 624
+    },
+    "rating": {
+      "value": 4.74,
+      "reviews": 579
+    },
+    "inStock": true
+  },
+  {
+    "title": "Жизнь взаймы, или У неба любимчиков нет",
+    "author": "Эрих Мария Ремарк",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 429,
+      "old": 536
+    },
+    "rating": {
+      "value": 4.47,
+      "reviews": 684
+    },
+    "inStock": true
+  },
+  {
+    "title": "Трудовой кодекс Российской Федерации на 2027 год. Со всеми изменениями, законопроектами и постановлениями судов",
+    "author": "Законы и Кодексы",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 229,
+      "old": 286
+    },
+    "rating": {
+      "value": 4.93,
+      "reviews": 21
+    },
+    "inStock": true
+  },
+  {
+    "title": "Илиада",
+    "author": "Гомер",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 349,
+      "old": 436
+    },
+    "rating": {
+      "value": 4.78,
+      "reviews": 236
+    },
+    "inStock": true
+  },
+  {
+    "title": "География. 8 класс. Контурные карты",
+    "author": "Алексей Матвеев",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 249,
+      "old": 311
+    },
+    "rating": {
+      "value": 4.61,
+      "reviews": 24
+    },
+    "inStock": true
+  },
+  {
+    "title": "Граф Монте-Кристо [Роман. В 2 т.] Том I",
+    "author": "Александр Дюма (отец)",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 369,
+      "old": 461
+    },
+    "rating": {
+      "value": 4.74,
+      "reviews": 524
+    },
+    "inStock": true
+  },
+  {
+    "title": "Гражданский кодекс Российской Федерации на 2027 год. Со всеми изменениями, законопроектами и постановлениями судов",
+    "author": "Законы и Кодексы",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 359,
+      "old": 449
+    },
+    "rating": {
+      "value": 4.87,
+      "reviews": 28
+    },
+    "inStock": true
+  },
+  {
+    "title": "Гранатовый браслет",
+    "author": "Александр Куприн",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 309,
+      "old": 386
+    },
+    "rating": {
+      "value": 4.53,
+      "reviews": 555
+    },
+    "inStock": true
+  },
+  {
+    "title": "Пропаганда",
+    "author": "Эдвард Луис Бернейс",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 309,
+      "old": 386
+    },
+    "rating": {
+      "value": 4.55,
+      "reviews": 355
+    },
+    "inStock": true
+  },
+  {
+    "title": "Собор Парижской Богоматери",
+    "author": "Виктор Мари Гюго",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 369,
+      "old": 461
+    },
+    "rating": {
+      "value": 4.62,
+      "reviews": 738
+    },
+    "inStock": true
+  },
+  {
+    "title": "Удушье",
+    "author": "Чак Паланик",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 429,
+      "old": 536
+    },
+    "rating": {
+      "value": 4.45,
+      "reviews": 532
+    },
+    "inStock": true
+  },
+  {
+    "title": "География. 7 класс. Атлас",
+    "author": "Ирина Есипова",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 479,
+      "old": 599
+    },
+    "rating": {
+      "value": 4.58,
+      "reviews": 43
+    },
+    "inStock": true
+  },
+  {
+    "title": "Лучшее во мне: роман",
+    "author": "Николас Спаркс",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 429,
+      "old": 536
+    },
+    "rating": {
+      "value": 4.81,
+      "reviews": 616
+    },
+    "inStock": true
+  },
+  {
+    "title": "Однажды я встретил слона (покет)",
+    "author": "Кейя Мидзуно",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 429,
+      "old": 536
+    },
+    "rating": {
+      "value": 4.72,
+      "reviews": 125
+    },
+    "inStock": true
+  },
+  {
+    "title": "Кровь и попкорн",
+    "author": "Лина Винчестер",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 449,
+      "old": 561
+    },
+    "rating": {
+      "value": 4.88,
+      "reviews": 466
+    },
+    "inStock": true
+  },
+  {
+    "title": "Понедельник начинается в субботу: сказка для научных работников младшего возраста",
+    "author": "Борис Стругацкий, Аркадий Стругацкий",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 449,
+      "old": 561
+    },
+    "rating": {
+      "value": 4.4,
+      "reviews": 424
+    },
+    "inStock": true
+  },
+  {
+    "title": "География. 8-9 классы. Атлас",
+    "author": "М. Петрова",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 479,
+      "old": 599
+    },
+    "rating": {
+      "value": 4.66,
+      "reviews": 25
+    },
+    "inStock": true
+  },
+  {
+    "title": "Смерть в облаках",
+    "author": "Агата Кристи",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 479,
+      "old": 599
+    },
+    "rating": {
+      "value": 4.75,
+      "reviews": 1100
+    },
+    "inStock": true
+  },
+  {
+    "title": "1984 (новый перевод): роман",
+    "author": "Джордж Оруэлл",
+    "binding": "",
+    "price": {
+      "current": 369,
+      "old": 461
+    },
+    "rating": {
+      "value": 4.7,
+      "reviews": 273
+    },
+    "inStock": true
+  },
+  {
+    "title": "Ночь перед ноябрем",
+    "author": "Алиса Джукич",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 449,
+      "old": 539
+    },
+    "rating": {
+      "value": 4.67,
+      "reviews": 382
+    },
+    "inStock": true
+  },
+  {
+    "title": "Аид и Персефона. Симфония судьбы. Новелла",
+    "author": "Дана Делон",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 399,
+      "old": 499
+    },
+    "rating": {
+      "value": 4.77,
+      "reviews": 2100
+    },
+    "inStock": true
+  },
+  {
+    "title": "География. 5 класс. Атлас. (РГО)",
+    "author": "Наталья Ольховая, Алексей Приваловский",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 449,
+      "old": 561
+    },
+    "rating": {
+      "value": 4.49,
+      "reviews": 36
+    },
+    "inStock": true
+  },
+  {
+    "title": "География. 6 класс. Контурные карты. (РГО)",
+    "author": "Наталья Ольховая, Алексей Приваловский",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 239,
+      "old": 299
+    },
+    "rating": {
+      "value": 4.74,
+      "reviews": 35
+    },
+    "inStock": true
+  },
+  {
+    "title": "Странник по звездам",
+    "author": "Джек Лондон",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 339,
+      "old": 424
+    },
+    "rating": {
+      "value": 4.56,
+      "reviews": 602
+    },
+    "inStock": true
+  },
+  {
+    "title": "Собачье сердце",
+    "author": "Михаил Булгаков",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 319,
+      "old": 399
+    },
+    "rating": {
+      "value": 4.67,
+      "reviews": 875
+    },
+    "inStock": true
+  },
+  {
+    "title": "Периодическая система элементов Д.И.Менделеева",
+    "author": "Максим Антошин",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 59,
+      "old": 74
+    },
+    "rating": {
+      "value": 4.85,
+      "reviews": 76
+    },
+    "inStock": true
+  },
+  {
+    "title": "Человек, который смеется",
+    "author": "Виктор Мари Гюго",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 379,
+      "old": 474
+    },
+    "rating": {
+      "value": 4.45,
+      "reviews": 559
+    },
+    "inStock": true
+  },
+  {
+    "title": "Выбор : роман",
+    "author": "Николас Спаркс",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 399,
+      "old": 499
+    },
+    "rating": {
+      "value": 4.65,
+      "reviews": 570
+    },
+    "inStock": true
+  },
+  {
+    "title": "Степной волк",
+    "author": "Герман Гессе",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 449,
+      "old": 561
+    },
+    "rating": {
+      "value": 4.4,
+      "reviews": 311
+    },
+    "inStock": true
+  },
+  {
+    "title": "Худеющий",
+    "author": "Стивен Кинг",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 429,
+      "old": 536
+    },
+    "rating": {
+      "value": 4.56,
+      "reviews": 753
+    },
+    "inStock": true
+  },
+  {
+    "title": "Солярис",
+    "author": "Станислав Лем",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 449,
+      "old": 561
+    },
+    "rating": {
+      "value": 4.46,
+      "reviews": 442
+    },
+    "inStock": true
+  },
+  {
+    "title": "На дне",
+    "author": "Максим Горький",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 309,
+      "old": 386
+    },
+    "rating": {
+      "value": 4.59,
+      "reviews": 386
+    },
+    "inStock": true
+  },
+  {
+    "title": "Федеральный закон \"О полиции\" на 2027 год",
+    "author": "Уголовно-процессуальное право",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 109,
+      "old": 136
+    },
+    "rating": {
+      "value": 5,
+      "reviews": 2
+    },
+    "inStock": true
+  },
+  {
+    "title": "IQ блокнот. 75 задачек для зоркого глаза",
+    "author": "Татьяна Тимофеева",
+    "binding": "",
+    "price": {
+      "current": 239,
+      "old": 299
+    },
+    "rating": {
+      "value": 4.9,
+      "reviews": 82
+    },
+    "inStock": true
+  },
+  {
+    "title": "Дочь священника : роман",
+    "author": "Джордж Оруэлл",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 379,
+      "old": 474
+    },
+    "rating": {
+      "value": 4.43,
+      "reviews": 489
+    },
+    "inStock": true
+  },
+  {
+    "title": "Чума",
+    "author": "Альбер Камю",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 499,
+      "old": 624
+    },
+    "rating": {
+      "value": 4.49,
+      "reviews": 374
+    },
+    "inStock": true
+  },
+  {
+    "title": "Ваш покорный слуга кот",
+    "author": "Сосэки Нацумэ",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 429,
+      "old": 536
+    },
+    "rating": {
+      "value": 4.17,
+      "reviews": 611
+    },
+    "inStock": true
+  },
+  {
+    "title": "Творцы совпадений",
+    "author": "Йоав Блум",
+    "binding": "Мягкая обложка",
+    "price": {
+      "current": 399,
+      "old": 499
+    },
+    "rating": {
+      "value": 4.45,
+      "reviews": 637
+    },
+    "inStock": true
+  }
+]
